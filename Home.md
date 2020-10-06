@@ -41,3 +41,9 @@ Use this only as as **a last resort**. Even if the workshop is not providing the
 * http://www.thespeechark.com/ukspeech2019/abstractBook_UKSpeech2019_fin_noLogos.pdf
 * https://schufo.github.io/files/waspaa_2019_paper.pdf
 
+## Video of the presentation
+If your work has a video recording of the presentation, please add a valid video URL. 
+```yaml
+  video: https://youtu.be/NeB-jTI9GzI
+```
+If it is not hosted by the conference and you / your institution have the rights to distribute the video, please upload it to YouTube or Vimeo.
