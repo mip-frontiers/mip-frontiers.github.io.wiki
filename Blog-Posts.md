@@ -2,6 +2,10 @@
 
 Here are some standardized patterns that can be used for writing blog posts.
 
+## Cover image and other resources
+
+Please find a nice cover image to be used as a cover and will pop up in social media sharing. Create a directory in `/posts/your-post` and put the image and all your other resources there. 
+
 ## Figures
 
 Here is the proper way to add images with image and captions centered
@@ -38,4 +42,4 @@ At a minimum, please use [Grammarly](https://app.grammarly.com/) to check basic 
 
 ## Publishing
 
-Once the blog post had been proof-read, please write in #blog channel in slack, so we can tweet the link to the blog post. Make sure that the **dates** in both the filename and front matter are updated.
+Once the blog post had been proof-read, please write in the #blog channel in slack, so we can tweet the link to the blog post. Make sure that the **dates** in both the filename and front matter are updated.
