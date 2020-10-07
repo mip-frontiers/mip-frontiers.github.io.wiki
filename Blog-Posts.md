@@ -28,6 +28,10 @@ The recommended way of doing citations is to use [extended markdown footnotes](h
 ```
 Please provide hyperlinked DOI or short URL in the references section to streamline the reader's experience. You can use whatever citation style, as long as it is consistent within the post.
 
+## Math
+
+Thanks to [MathJax](https://www.mathjax.org/) you can use LaTeX in the markdown to do equations and variables, just enclose it like this: `$$f(x)$$`.
+
 ## Proof-reading
 
 At a minimum, please use [Grammarly](https://app.grammarly.com/) to check basic grammar and spelling.
