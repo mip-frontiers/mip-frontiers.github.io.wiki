@@ -1,6 +1,8 @@
+# Blog Posts
+
 Here are some standardized patterns that can be used for writing blog posts.
 
-# Figures
+## Figures
 
 Here is the proper way to add images with image and captions centered
 
@@ -15,7 +17,7 @@ Here is the proper way to add images with image and captions centered
 
 If you want to reduce the size of the image, add `style="width: 500px;"` with desired width to the `<img>` tag. Please don't use `width` property.
 
-# Citations
+## Citations
 
 The recommended way of doing citations is to use [extended markdown footnotes](https://www.markdownguide.org/extended-syntax/#footnotes). Example
 ```
@@ -26,10 +28,10 @@ The recommended way of doing citations is to use [extended markdown footnotes](h
 ```
 Please provide hyperlinked DOI or short URL in the references section to streamline the reader's experience. You can use whatever citation style, as long as it is consistent within the post.
 
-# Proof-reading
+## Proof-reading
 
 At a minimum, please use [Grammarly](https://app.grammarly.com/) to check basic grammar and spelling.
 
-# Publishing
+## Publishing
 
 Once the blog post had been proof-read, please write in #blog channel in slack, so we can tweet the link to the blog post. Make sure that the **dates** in both the filename and front matter are updated.
