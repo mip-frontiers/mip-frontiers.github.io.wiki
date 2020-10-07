@@ -1,5 +1,3 @@
-Welcome to the [mip-frontiers.eu](https://mip-forntiers.eu) wiki! Here you can find information on several topics that are related to MIP-Frontiers.
-
 # Publications
 
 Everybody is responsible for keeping the publication list on the website up to date with their own publications.
